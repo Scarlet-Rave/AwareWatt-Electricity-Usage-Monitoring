@@ -55,7 +55,7 @@ The first version was a finished screen design and a Python prototype that read 
 
 ## Project structure
 
-| To change | Go to |
+| Section | File Location |
 | --- | --- |
 | Colours and layout | `css/app.css` |
 | Sample readings | `js/data.js` |
