@@ -2,7 +2,7 @@
 
 **AwareWatt lets dormitory staff and students see where electricity is used, spot voltage spikes and earn rewards for saving energy.**
 
-### [Open the live website](https://scarlet-rave.github.io/AwareWatt/)
+### [Open the live website](https://scarlet-rave.github.io/AwareWatt-Electricity-Usage-Monitoring/)
 
 No installation or account is required, and your changes stay in your browser.
 
@@ -70,8 +70,8 @@ The first version was a finished screen design and a Python prototype that read 
 **Requirements:** Node.js 22 or newer.
 
 ```bash
-git clone https://github.com/Scarlet-Rave/AwareWatt.git
-cd AwareWatt
+git clone https://github.com/Scarlet-Rave/AwareWatt-Electricity-Usage-Monitoring.git
+cd AwareWatt-Electricity-Usage-Monitoring
 npm start
 ```
 
